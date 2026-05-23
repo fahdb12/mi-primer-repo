@@ -2,7 +2,7 @@
 
 Un repositorio de prueba para aprender el flujo de trabajo con GitHub.
 
-## Descripcion
+## Descripción
 
 Este proyecto contiene una calculadora simple en Python.
 
@@ -16,5 +16,5 @@ python calculadora.py
 
 - Suma
 - Resta
-- Multiplicacion
-- Division
+- Multiplicación
+- División
